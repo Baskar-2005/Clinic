@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "FjKYb4R5LzcZ7hlJkQJc2"
+uri = "file://artifacts/shree-dental/src/assets/images/hero.png"
+type = "image"
+title = "Hero clinic image"
+
+[[generated]]
+id = "cDSnC1VXPHjalkc3aWyXb"
+uri = "file://artifacts/shree-dental/src/assets/images/clinic-interior.png"
+type = "image"
+title = "Clinic interior"
+
+[[generated]]
+id = "8iKkXWXJAFZu97KXKloq2"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-1.png"
+type = "image"
+title = "Smile transformation"
+
+[[generated]]
+id = "hFO6Yfquumaa2vIS2nlRg"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-2.png"
+type = "image"
+title = "Smile transformation"
+
+[[generated]]
+id = "GvuGp_bH_NPPmiLI4v7Zp"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-3.png"
+type = "image"
+title = "Smile transformation"
+
+[[generated]]
+id = "YxZjUjeVDRt7SBPwNO2MF"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-4.png"
+type = "image"
+title = "Smile transformation"
+
+[[generated]]
+id = "SiPbDqBRbe1gZTEdXZedn"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-5.png"
+type = "image"
+title = "Smile transformation"
+
+[[generated]]
+id = "GuVIT95orEMWlKG7w7ZYK"
+uri = "file://artifacts/shree-dental/src/assets/images/gallery-6.png"
+type = "image"
+title = "Smile transformation"

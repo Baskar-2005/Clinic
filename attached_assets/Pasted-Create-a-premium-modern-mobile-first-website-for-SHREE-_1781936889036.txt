@@ -1,0 +1,421 @@
+Create a premium, modern, mobile-first website for **SHREE DENTAL CLINIC**.
+
+## Brand Identity
+
+Clinic Name:
+SHREE DENTAL CLINIC
+
+Industry:
+Dental Clinic & Oral Healthcare
+
+Tagline:
+"Creating Healthy Smiles with Gentle Care"
+
+Location:
+Meenakshi Complex,
+No. 20A, Nethaji Road,
+Allpettai, Manjakuppam,
+Cuddalore, Tamil Nadu 607001
+
+Phone:
++91 97860 92929
+
+Rating:
+⭐ 4.9/5 (18+ Reviews)
+
+Working Hours:
+9:30 AM – 9:00 PM
+
+---
+
+# Design Style
+
+Create a premium dental healthcare experience that feels:
+
+* Clean
+* Modern
+* Hygienic
+* Trustworthy
+* Family Friendly
+* Luxury Dental Care
+
+Use:
+
+* Poppins Font Everywhere
+* Soft Rounded Corners (16px)
+* Glassmorphism Effects
+* Premium Animations
+* Smooth Scrolling
+* Mobile First Design
+* Large White Spaces
+* Modern Medical Illustrations
+
+---
+
+# Color Palette
+
+Primary:
+#14B8A6 (Premium Teal)
+
+Secondary:
+#0EA5E9 (Soft Sky Blue)
+
+Accent:
+#34D399 (Fresh Mint Green)
+
+Background:
+#F8FAFC
+
+Card Background:
+#FFFFFF
+
+Text Dark:
+#0F172A
+
+Light Gray:
+#E2E8F0
+
+Hero Gradient:
+linear-gradient(
+135deg,
+#14B8A6 0%,
+#0EA5E9 100%
+)
+
+The overall feel should be fresh, bright, hygienic, and welcoming.
+
+---
+
+# Homepage Sections
+
+## Hero Section
+
+Full-screen premium hero.
+
+Headline:
+
+"Your Smile Deserves the Best Care"
+
+Subheadline:
+
+"Advanced dental treatments, gentle care, and healthy smiles for the entire family."
+
+Display:
+
+⭐ 4.9 Rating
+
+18+ Happy Reviews
+
+Modern Dental Care
+
+CTA Buttons:
+
+Book Appointment
+
+Call Now
+
+WhatsApp Us
+
+Hero image:
+Professional dentist consultation with happy patient.
+
+Floating cards:
+
+✔ Experienced Dental Care
+
+✔ Modern Equipment
+
+✔ Comfortable Treatments
+
+✔ Affordable Dental Solutions
+
+---
+
+## Trust Statistics
+
+Animated Counters:
+
+500+
+Happy Smiles
+
+4.9★
+Patient Rating
+
+10+
+Dental Services
+
+100%
+Patient Care Focus
+
+---
+
+## About Clinic
+
+Title:
+
+Welcome to Shree Dental Clinic
+
+Content:
+
+Shree Dental Clinic is dedicated to providing comprehensive dental care with a focus on comfort, hygiene, and long-term oral health. We combine modern dental technology with a patient-friendly approach to ensure every visit is stress-free and effective.
+
+Highlights:
+
+✔ Personalized Treatment
+
+✔ Modern Dental Equipment
+
+✔ Gentle Care
+
+✔ Family Dentistry
+
+✔ Affordable Pricing
+
+✔ Preventive Dental Care
+
+---
+
+## Services Section
+
+Premium dental service cards.
+
+Services:
+
+General Dental Checkup
+
+Teeth Cleaning
+
+Dental Fillings
+
+Root Canal Treatment
+
+Tooth Extraction
+
+Dental Crowns
+
+Dental Bridges
+
+Cosmetic Dentistry
+
+Teeth Whitening
+
+Smile Makeover
+
+Pediatric Dentistry
+
+Preventive Dental Care
+
+Each card includes:
+
+Icon
+
+Short Description
+
+Hover Effects
+
+Learn More Button
+
+---
+
+## Why Choose Us
+
+Modern cards.
+
+Reasons:
+
+Experienced Dentist
+
+Advanced Technology
+
+Comfortable Environment
+
+Affordable Care
+
+Hygienic Clinic
+
+Patient-Friendly Approach
+
+Flexible Appointments
+
+Quality Treatment
+
+---
+
+## Before & After Smile Gallery
+
+Modern image grid.
+
+Include:
+
+Smile Corrections
+
+Teeth Whitening
+
+Dental Restoration
+
+Cosmetic Treatments
+
+Lightbox Image Viewer
+
+Hover Zoom Effects
+
+---
+
+## Patient Testimonials
+
+Premium slider.
+
+Review 1:
+
+"Very kind doctor and thanks for the good experience."
+
+Review 2:
+
+"Good service and good treatment."
+
+Review 3:
+
+"Highly recommended for quality dental care."
+
+Display:
+
+5-Star Rating
+
+Patient Avatar
+
+Modern Glass Cards
+
+---
+
+## Appointment Booking Form
+
+Fields:
+
+Patient Name
+
+Phone Number
+
+Email
+
+Preferred Date
+
+Treatment Needed
+
+Message
+
+Submit Button
+
+Show success popup after booking.
+
+---
+
+## FAQ Section
+
+Accordion Design.
+
+Questions:
+
+Do I need an appointment?
+
+What treatments do you provide?
+
+How often should I get a dental checkup?
+
+Do you provide teeth whitening?
+
+Is root canal treatment available?
+
+What are your clinic timings?
+
+---
+
+## Location Section
+
+Google Maps Embed.
+
+Display:
+
+Clinic Address
+
+Phone Number
+
+Working Hours
+
+Call Now Button
+
+Get Directions Button
+
+WhatsApp Button
+
+---
+
+## Final CTA Section
+
+Headline:
+
+"Start Your Journey to a Healthier Smile"
+
+Subheadline:
+
+"Book your appointment today and experience comfortable, professional dental care."
+
+Buttons:
+
+Book Appointment
+
+Call Now
+
+WhatsApp
+
+---
+
+## Footer
+
+Clinic Information
+
+Quick Links
+
+Services
+
+Contact Information
+
+Social Media Icons
+
+Google Maps Link
+
+Copyright
+
+---
+
+# Premium Features
+
+Sticky Navbar
+
+Floating WhatsApp Button
+
+Floating Call Button
+
+SEO Optimized
+
+Fast Loading
+
+Framer Motion Animations
+
+Glassmorphism UI
+
+Google Maps Integration
+
+Online Appointment Booking
+
+Google Reviews Section
+
+Mobile Responsive
+
+Accessibility Friendly
+
+Schema Markup
+
+Professional Dental Branding
+
+Goal:
+Build a highly trustworthy, premium dental clinic website that increases appointment bookings, showcases patient satisfaction, and positions Shree Dental Clinic as one of the most trusted dental care centers in Cuddalore.

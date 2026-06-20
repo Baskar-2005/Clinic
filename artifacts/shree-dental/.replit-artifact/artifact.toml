@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Shree Dental Clinic"
+version = "1.0.0"
+id = "artifacts/shree-dental"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21421
+
+[services.development]
+run = "pnpm --filter @workspace/shree-dental run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shree-dental", "run", "build" ]
+publicDir = "artifacts/shree-dental/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21421"
+BASE_PATH = "/"
